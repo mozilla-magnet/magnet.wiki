@@ -1,6 +1,6 @@
 # Welcome to the Magnet wiki!
 
-This page is a chronological history of our progress. We'll create more pages as we need them.
+This page is a chronological history of our progress in [Magnet project](https://github.com/mozilla-magnet/magnet). We'll create more pages as we need them.
 
 ### Week of May 2nd, 2016
 
