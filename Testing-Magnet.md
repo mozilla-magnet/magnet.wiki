@@ -10,7 +10,7 @@ There are many ways to download and install the Magnet client:
 
 2. Installation via your laptop. In case you want to install the apk from your laptop you can do just download the app-release.apk to any folder in your computer and install it using Android developer tools via the command:
 
-    adb install app-release.apk
+    `adb install app-release.apk`
 
    (Please note that for doing so you need to enable USB Debugging in your Android device settings)
 
