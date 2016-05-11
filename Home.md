@@ -4,6 +4,10 @@ This page is a chronological history of our progress in [Magnet project](https:/
 
 ### Week of May 2nd, 2016
 
+* Research: After reviewing some assumptions/hypotheses about our project, we have decided to start with the assumption that **people will be willing to broadcast their personal information, specially in events as conferences**, being the target audience Conference presenters. Research plan to refine and validate this hypotheses will be done during this week, but the rest of the Team will start having informal talks with people inside Mozilla that are used to present in conferences and other events.
+
+* Development: We already have downloadable builds. [Project Magnet](https://github.com/mozilla-magnet/magnet) in GitHub has been updated so the community can have all the info available to download Android builds and also create their own ones in Android and iOS.
+
 ### Week of April 25th, 2016
 
 * We finished [Sprint 1](https://wiki.mozilla.org/Connected_Devices/Projects/Magnet/Sprint_1) and we already have a very basic client for Android and iOS to discover physical webs. This will be useful for prototyping and hypothesis validation. Some demo videos for [iOS](https://www.youtube.com/watch?v=gwU6sLHOBPs) and [Android](https://www.youtube.com/watch?v=l9zB4xDgjjs) were recorded during our Sprint 1 Demo and Retrospective
