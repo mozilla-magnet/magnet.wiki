@@ -1,20 +1,20 @@
-## Home
+### Home
 
 - Guest music control
 
-## Travel
+### Travel
 
 - Bus Stop
 - Tube map
 
-## Cafe/bar
+### Cafe/bar
 
 - Currently playing track
 - Social media promotion
 - Promotional coupons
 - Advertise wifi credentials
 
-## Shop
+### Shop
 
 - Video demo of product in shop-front
 - Purchase product online now
@@ -23,13 +23,13 @@
 - Native app promotion
 - Promotional coupons
 
-## Gallery/Museum
+### Gallery/Museum
 
 - Audio guide
 - Item description
 - Promoting current exhibition
 
-## Conference
+### Conference
 
 - Schedule (what's up next)
 - Venue map
@@ -40,7 +40,7 @@
 - Real-time social #topic wall (shows live posting with official hashtag) [embedded timelines](https://dev.twitter.com/web/embedded-timelines/search)
   - Live sentiment (agree/disagree) with speaker
 
-## Misc
+### Misc
 
 - Movie trailer
 - Venue calendar
