@@ -2,6 +2,7 @@
 
 - Guest music control
 - Light switch control
+- Advertise wifi credentials (close proximity)
 
 ### Travel
 
