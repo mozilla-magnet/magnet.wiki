@@ -1,0 +1,23 @@
+- Bus Stop
+- Tube map
+- Movie trailer
+- Venue calendar
+- Promo coupons
+- Native app promotion
+- Social media promotion
+- Drive through ordering
+- Mini promotional games
+- Incentivise return/loyalty
+- Advertise wifi credentials
+- Buy tickets quickly
+- Currently playing track
+- Ordering drinks to your seat in a stadium
+- Conference
+  - Schedule (what's up next)
+  - Venue map
+  - Impromptu announcements
+    - 'lunch is served'
+    - 'the after party is ___ at ___pm'
+    - 'the link to my slides'
+  - Real-time social #topic wall (shows live posting with official hashtag)
+  - Live sentiment (agree/disagree) with speaker
