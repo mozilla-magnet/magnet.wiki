@@ -1,28 +1,51 @@
+## Home
+
+- Guest music control
+
+## Travel
+
 - Bus Stop
 - Tube map
+
+## Cafe/bar
+
+- Currently playing track
+- Social media promotion
+- Promotional coupons
+- Advertise wifi credentials
+
+## Shop
+
+- Video demo of product in shop-front
+- Purchase product online now
+- Incentivise return/loyalty
+- Social media promotion
+- Native app promotion
+- Promotional coupons
+
+## Gallery/Museum
+
+- Audio guide
+- Item description
+- Promoting current exhibition
+
+## Conference
+
+- Schedule (what's up next)
+- Venue map
+- Impromptu announcements (could be the last tweet from an official account)
+  - 'lunch is served'
+  - 'the after party is ___ at ___pm'
+  - 'the link to my slides'
+- Real-time social #topic wall (shows live posting with official hashtag) [embedded timelines](https://dev.twitter.com/web/embedded-timelines/search)
+  - Live sentiment (agree/disagree) with speaker
+
+## Misc
+
 - Movie trailer
 - Venue calendar
-- Promo coupons
-- Native app promotion
-- Social media promotion
 - Drive through ordering
 - Mini promotional games
-- Incentivise return/loyalty
-- Advertise wifi credentials
 - Buy tickets quickly
-- Currently playing track
 - Ordering drinks to your seat in a stadium
 - Busker promoting their soundcloud/youtube
-- Gallery
-  - Audio guide
-  - Item description
-  - Promoting current exhibition
-- Conference
-  - Schedule (what's up next)
-  - Venue map
-  - Impromptu announcements (could be the last tweet from an official account)
-    - 'lunch is served'
-    - 'the after party is ___ at ___pm'
-    - 'the link to my slides'
-  - Real-time social #topic wall (shows live posting with official hashtag) [embedded timelines](https://dev.twitter.com/web/embedded-timelines/search)
-  - Live sentiment (agree/disagree) with speaker
