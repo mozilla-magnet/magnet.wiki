@@ -1,6 +1,7 @@
 ### Home
 
 - Guest music control
+- Light switch control
 
 ### Travel
 
