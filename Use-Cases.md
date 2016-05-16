@@ -48,6 +48,6 @@
 - Venue calendar
 - Drive through ordering
 - Mini promotional games
-- Buy tickets quickly
+- Buy tickets without standing in line
 - Ordering drinks to your seat in a stadium
 - Busker promoting their soundcloud/youtube
