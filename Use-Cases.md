@@ -12,6 +12,11 @@
 - Buy tickets quickly
 - Currently playing track
 - Ordering drinks to your seat in a stadium
+- Busker promoting their soundcloud/youtube
+- Gallery
+  - Audio guide
+  - Item description
+  - Promoting current exhibition
 - Conference
   - Schedule (what's up next)
   - Venue map
