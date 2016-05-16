@@ -15,7 +15,7 @@
 - Conference
   - Schedule (what's up next)
   - Venue map
-  - Impromptu announcements
+  - Impromptu announcements (could be the last tweet from an official account)
     - 'lunch is served'
     - 'the after party is ___ at ___pm'
     - 'the link to my slides'
