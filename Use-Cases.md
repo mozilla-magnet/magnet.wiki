@@ -19,5 +19,5 @@
     - 'lunch is served'
     - 'the after party is ___ at ___pm'
     - 'the link to my slides'
-  - Real-time social #topic wall (shows live posting with official hashtag)
+  - Real-time social #topic wall (shows live posting with official hashtag) [embedded timelines](https://dev.twitter.com/web/embedded-timelines/search)
   - Live sentiment (agree/disagree) with speaker
