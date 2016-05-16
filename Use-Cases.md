@@ -17,7 +17,7 @@
 
 ### Shop
 
-- Video demo of product in shop-front
+- Video demo of product in shop window
 - Purchase product online now
 - Incentivise return/loyalty
 - Social media promotion
