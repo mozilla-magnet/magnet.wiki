@@ -5,8 +5,9 @@
 
 ### Travel
 
-- Bus Stop
+- Bus stop live countdown
 - Tube map
+- Disruptions/delays
 
 ### Cafe/bar
 
