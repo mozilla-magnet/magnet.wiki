@@ -2,6 +2,12 @@
 
 This page is a chronological history of our progress in [Magnet project](https://github.com/mozilla-magnet/magnet). We'll create more pages as we need them.
 
+### Week of May 9th, 2016
+* Research: [Interview guide](https://docs.google.com/document/d/1qTx8KuwD7LVKI8hAQgaufKAu05IXgH-1ND1_n4hhTn8/edit) is ready and the team is starting with the first interviews. We plan to finish them by May 27th, after that we will analyze the results together to check if the hypothesis have been validated and determine the next steps.
+* [Sprint 2](https://wiki.mozilla.org/Connected_Devices/Projects/Magnet/Sprint_2) finished and some demos videos have been recorded to show the progress of the project. We have been able to [integrate Magnet and Sched](https://www.youtube.com/watch?v=_SJ3BUC_i1Y) app and [new visual features](https://www.youtube.com/watch?v=QqEbqCi4rqI) has been added as custom web views and feature to provide the user the option to get rid of one of the tiles or cards.
+* [Sprint 3](https://wiki.mozilla.org/Connected_Devices/Projects/Magnet/Sprint_3) started this week, goals apart of doing interviews, are the stabilization of the app to avoid server to explode if it's used by many people and prepare a regression test and execution for the Sched adaptor as some issues have already been raised and need to be fixed
+
+
 ### Week of May 2nd, 2016
 
 * Research: After reviewing some assumptions/hypotheses about our project, we have decided to start with the assumption that **people will be willing to broadcast their personal information, specially in events as conferences**, being the target audience Conference presenters. Research plan to refine and validate this hypotheses will be done during this week, but the rest of the Team will start having informal talks with people inside Mozilla that are used to present in conferences and other events.
