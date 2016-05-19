@@ -42,6 +42,8 @@
   - 'the link to my slides'
 - Real-time social #topic wall (shows live posting with official hashtag) [embedded timelines](https://dev.twitter.com/web/embedded-timelines/search)
 - Live sentiment (agree/disagree) with speaker
+- Code of conduct
+- Sexual harassment help
 
 ### Misc
 
