@@ -44,6 +44,8 @@
 - Live sentiment (agree/disagree) with speaker
 - Code of conduct
 - Sexual harassment help
+- Power outlet locations
+- Rest area location
 
 ### Misc
 
