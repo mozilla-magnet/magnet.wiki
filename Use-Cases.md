@@ -46,6 +46,12 @@
 - Sexual harassment help
 - Power outlet locations
 - Rest area location
+- Booths
+  - Join mailing list
+  - Competition entry
+  - Fun interactions
+    - Tapping a tile makes a big light flash
+    - User input (image/text) from a tile appears on a big screen
 
 ### Misc
 
