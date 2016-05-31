@@ -7,7 +7,7 @@ Beacons are how physical objects “announce” the URLs they are linked to. A b
 The mobile device is the main “consumer” of the URLs announced by the beacons. The way the mobile device interacts with the beacons is via the Magnet Client, which is available for Android and iOS.
 
 ### [Magnet Metadata Server](https://github.com/mozilla-magnet/magnet-metadata-service)
-The magnet metadata server contains additional information about beacons. Multiple types of additional metadata information could be stored for every beacon, for instance:
+he magnet metadata server provides additional information about beacons. It does show by analysing the URL and looking for additional metadata. Multiple types of additional metadata information could be offered for every beacon, for instance:
 * Name: A human readable name for the beacon.
 * Icon: An graphical resource linked to the beacon.
 * Widget: A small, minified representation of the Beacon URL Website. The idea of the widget, is that it can be directly embedded in the Magnet application so the user can get more information about the URL behind a beacon without the need to click on it.
