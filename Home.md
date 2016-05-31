@@ -2,6 +2,12 @@
 
 This page is a chronological history of our progress in [Magnet project](https://github.com/mozilla-magnet/magnet). We'll create more pages as we need them.
 
+
+### Week of May 23th, 2016
+* Research: Interviews ongoing, we plan to finish them this Thursday (May 27th) so on Friday we will start with the Research Analysis
+* Development: Sprint 3 ongoing, QA test plan started for sched integration and the already implemented features in Magnet. we continue with the bug fixing for sched integration and adding cache to our metadata server ( We met with Activity Stream people to help us with the stabilization of the app/server)
+* We had some time for prototyping and we transformed a dumb speaker to a sonos using a raspberry pi with mopidy server streaming using spotify and everything controlled from a simple web interface that is advertised to people via physical web. [Demo video](https://www.youtube.com/watch?v=SVSvI0XUpc0)
+
 ### Week of May 9th, 2016
 * Research: [Interview guide](https://docs.google.com/document/d/1qTx8KuwD7LVKI8hAQgaufKAu05IXgH-1ND1_n4hhTn8/edit) is ready and the team is starting with the first interviews. We plan to finish them by May 27th, after that we will analyze the results together to check if the hypothesis have been validated and determine the next steps.
 * [Sprint 2](https://wiki.mozilla.org/Connected_Devices/Projects/Magnet/Sprint_2) finished and some demos videos have been recorded to show the progress of the project. We have been able to [integrate Magnet and Sched](https://www.youtube.com/watch?v=_SJ3BUC_i1Y) app and [new visual features](https://www.youtube.com/watch?v=QqEbqCi4rqI) has been added as custom web views and feature to provide the user the option to get rid of one of the tiles or cards.
