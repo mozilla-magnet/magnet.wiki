@@ -1,12 +1,12 @@
 Magnet Solution is composed by three different elements:
 
-### Beacons 
-Beacons are how physical objects “announce” the URLs they are linked to. A beacon could be based on Bluetooth Low Energy or on WiFi mDNS. The URL the beacon announces is typically configured by the beacon owner with some tools provided by the Beacon manufacturer. The amount of information the beacon can send is very limited, and hence, apart from the URL, nothing else can be sent (e.g. no chance to announce also information such as an icon or a human readable label). The URL could be a link to a twitter account, to a video, to an intranet website, etc. You can find more information about beacons at [Beacons info](https://github.com/mozilla-magnet/magnet/wiki/Beacons).
+### [Beacons](https://github.com/mozilla-magnet/magnet/wiki/Beacons)
+Beacons are how physical objects “announce” the URLs they are linked to. A beacon could be based on Bluetooth Low Energy or on WiFi mDNS. The URL the beacon announces is typically configured by the beacon owner with some tools provided by the Beacon manufacturer. The amount of information the beacon can send is very limited, and hence, apart from the URL, nothing else can be sent (e.g. no chance to announce also information such as an icon or a human readable label). The URL could be a link to a twitter account, to a video, to an intranet website, etc. 
 
-### Magnet Client
+### [Magnet Client](https://github.com/mozilla-magnet/magnet-client)
 The mobile device is the main “consumer” of the URLs announced by the beacons. The way the mobile device interacts with the beacons is via the Magnet Client, which is available for Android and iOS.
 
-### Magnet Metadata Server
+### [Magnet Metadata Server](https://github.com/mozilla-magnet/magnet-metadata-service)
 The magnet metadata server contains additional information about beacons. Multiple types of additional metadata information could be stored for every beacon, for instance:
 * Name: A human readable name for the beacon.
 * Icon: An graphical resource linked to the beacon.
