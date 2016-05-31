@@ -13,6 +13,7 @@ The magnet metadata server contains additional information about beacons. Multip
 * Widget: A small, minified representation of the Beacon URL Website. The idea of the widget, is that it can be directly embedded in the Magnet application so the user can get more information about the URL behind a beacon without the need to click on it.
 
 ### MAGNET MAIN FLOW:
+![magnet_architecture](https://cloud.githubusercontent.com/assets/1402627/15676284/f4785f0c-2745-11e6-9382-b1a30bdaa753.png)
 
 1. The Magnet Client scans which beacons are announcing URLs nearby either via Bluetooth or mDNS and retrieves the URLs linked to all the discovered ones.
 2. The Magnet Client makes a request to the Metadata Server to check if it has additional information about the Beacons it has just discovered.
