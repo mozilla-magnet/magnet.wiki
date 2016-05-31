@@ -5,7 +5,7 @@ This page is a chronological history of our progress in [Magnet project](https:/
 
 ### Week of May 23th, 2016
 * Research: Interviews ongoing, we plan to finish them this Thursday (May 27th) so on Friday we will start with the Research Analysis
-* Development: Sprint 3 ongoing, QA test plan started for sched integration and the already implemented features in Magnet. we continue with the bug fixing for sched integration and adding cache to our metadata server ( We met with Activity Stream people to help us with the stabilization of the app/server)
+* Development: [Sprint 3](https://wiki.mozilla.org/Connected_Devices/Projects/Magnet/Sprint_3) ongoing, QA test plan started for sched integration and the already implemented features in Magnet. we continue with the bug fixing for sched integration and adding cache to our metadata server ( We met with Activity Stream people to help us with the stabilization of the app/server)
 * We had some time for prototyping and we transformed a dumb speaker to a sonos using a raspberry pi with mopidy server streaming using spotify and everything controlled from a simple web interface that is advertised to people via physical web. [Demo video](https://www.youtube.com/watch?v=SVSvI0XUpc0)
 
 ### Week of May 9th, 2016
