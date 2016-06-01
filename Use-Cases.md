@@ -69,6 +69,7 @@
 - Sharing recent photos/videos 
 - Local points of interest (Google Maps)
 - Announcement whiteboard
+  - 'Breakfast served for next 20mins
 - Magnet app feedback
 - Magnet explainer
   - How to broadcast content
