@@ -62,3 +62,13 @@
 - Buy tickets without standing in line
 - Ordering drinks to your seat in a stadium
 - Busker promoting their soundcloud/youtube
+
+### MozLondon
+
+- Sched
+- Sharing recent photos/videos 
+- Local points of interest (Google Maps)
+- Announcement whiteboard
+- Magnet app feedback
+- Magnet explainer
+  - How to broadcast content
