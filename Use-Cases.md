@@ -46,6 +46,7 @@
 - Sexual harassment help
 - Power outlet locations
 - Rest area location
+- Live video stream of conference space (high up)
 - Booths
   - Join mailing list
   - Competition entry
