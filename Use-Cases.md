@@ -68,6 +68,7 @@
 
 - Sched
 - Sharing recent photos/videos 
+- Photo wall
 - Local points of interest (Google Maps)
 - Announcement whiteboard
   - 'Breakfast is served (next 20 mins)'
