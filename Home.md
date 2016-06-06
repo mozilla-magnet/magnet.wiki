@@ -3,6 +3,16 @@
 This page is a chronological history of our progress in [Magnet project](https://github.com/mozilla-magnet/magnet). We'll create more pages as we need them.
 
 
+### Week of May 30th, 2016
+After interviewing 7 conference presenters and after the analysis of all the info we have the results of our [first User Study](https://docs.google.com/presentation/d/1m1rQ0KVAAQNw-O--ey1w_u22Q2QJQUWO5vsbmvrL6Ms/edit?usp=sharing).
+Our previous hypothesis "We believe that broadcasting professional content (e.g. professional websites, contact info, twitter, etc) for conference presenters will help presenters promote themselves more easily than current methods" was invalidated our previous but we got other insights from the interviews to form 4 questions:
+* How can we lessen people’s anxiety at conferences?
+* What are the barriers for attendees to provide feedback?
+* Can we make starting a conversation easier?
+* Is Twitter the right tool for what attendees use it for?
+
+We are creating 3 types of experiments in London All Hands for further research to have more data about those new hypotheses and get some good insights that let us choose a single direction to follow
+
 ### Week of May 23th, 2016
 * Research: Interviews ongoing, we plan to finish them this Thursday (May 27th) so on Friday we will start with the Research Analysis
 * Development: [Sprint 3](https://wiki.mozilla.org/Connected_Devices/Projects/Magnet/Sprint_3) ongoing, QA test plan started for sched integration and the already implemented features in Magnet. we continue with the bug fixing for sched integration and adding cache to our metadata server ( We met with Activity Stream people to help us with the stabilization of the app/server)
