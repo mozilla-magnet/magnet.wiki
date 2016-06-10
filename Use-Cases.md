@@ -54,6 +54,10 @@
     - Tapping a tile makes a big light flash
     - User input (image/text) from a tile appears on a big screen
 
+### Airport
+
+- Departures/Arrivals board
+
 ### Misc
 
 - Movie trailer
