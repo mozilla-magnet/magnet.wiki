@@ -3,6 +3,27 @@
 This page is a chronological history of our progress in [Magnet project](https://github.com/mozilla-magnet/magnet). We'll create more pages as we need them.
 
 
+### Week of June 13th, 2016
+
+We were running a magnet experiment around the connected devices area in MozLondon like:
+
+* Schedule for the meetings room in the CD area.
+* Twitter feed for the #mozlondon hash tag.
+* Poll and feedback for the magnet experience.
+* Links to the best coffee shops or best pubs in London.
+* And also we gave away lots of beacons for people to advertise themselves.
+
+It was really nice, and soon we will analyze all the data that we got from this experiment
+
+As well we have time to meet with the Activity Stream Team and other teams inside Mozilla to discuss about a common solution for simplifying how we can have a 'tile' representation of a site. Also we must remark how useful was the meeting with the MozFest team to engage about possible collaboration with the festival.
+
+Also we got our MVP review with the Leadership team, they were happy with our progress and interested on this new web, so we setup some next steps from leadership team's feedback.
+* **Analyze the data from the London work week**: Taking a look to the data in the metrics server (launches, url clicked, url swiped) and the metadata server, checking the feedback form and contacting the people that gave us their email addresses.
+* **Articulate "what's is unique with this beacon technology"**: We need to contact Irina from the research team to try to have a deep dive in beacon technology.
+* **Create a plan for engagement**: How are we going to do this? We should not flood the user with notifications and when? At the moment of discovery, in a daily digest and story of the web founds during a day?
+
+Check this [post in Discourse](https://discourse.mozilla-community.org/t/post-london-next-steps/9330) published by Francisco to have more info about them. More action points have been added after a team's brainstorming so feel free to discuss, add more or remove in the post. Thanks!!
+
 ### Week of May 30th, 2016
 After interviewing 7 conference presenters and after the analysis of all the info we have the results of our [first User Study](https://docs.google.com/presentation/d/1m1rQ0KVAAQNw-O--ey1w_u22Q2QJQUWO5vsbmvrL6Ms/edit?usp=sharing).
 Our previous hypothesis "We believe that broadcasting professional content (e.g. professional websites, contact info, twitter, etc) for conference presenters will help presenters promote themselves more easily than current methods" was invalidated our previous but we got other insights from the interviews to form 4 questions:
