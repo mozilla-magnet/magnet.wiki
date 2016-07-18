@@ -2,6 +2,21 @@
 
 This page is a chronological history of our progress in [Magnet project](https://github.com/mozilla-magnet/magnet). We'll create more pages as we need them.
 
+### Week of July 18th, 2016
+We already have the User Findings from the experiments in MozLondon: [User Study #2](https://docs.google.com/presentation/d/1-WX6ls40wQTHgToK99PJcTaNsW7ezXlpUb5EptPK6Vs/edit?usp=sharing) and [Data Analysis](https://docs.google.com/document/d/1TqqyWVW0bqCUTuoawr4Irn_fk-6bpVJJ1yJHKMDmDiY/edit?usp=sharing). The key learnings from the User Study were:
+* More barriers to people interacting with and broadcasting their own content than expected.  
+* People didn’t stay engaged with the app - they forgot about it or it was too overwhelming.
+* People seemed more interested in locating people they knew than meeting new people.
+* Running many experiments at the same time made it harder to uncover insights.
+
+Regarding to the hypotheses we wanted to validate:
+* "Broadcasting helpful information (e.g. schedule, maps) to conference attendees will help alleviate their anxiety": although attendees found useful info (as sched) we think that it could have been more useful if it were more widely implemented in all the hotels, beides, we don't think we lowered anyone's anxiety.
+* "Broadcasting personal tidbits (e.g. Twitter handle) to other conference attendees will make networking easier": we did not create any network connections (in general), the barriers play a huge part for those that were broadcasting that combined with the fact that it was only the cd group and we already know almost everyone.
+
+We feel that continuing to focus on conferences/events, and being able to control the “ecosystem” (e.g. content and app), we will obtain clearer insights that can then be used to improve that platform. 
+
+The team has just landed basic "notifications" feature in iOS and Android to improve the engagement of the app, and in order to reduce the friction when distributing the application, we are working together with Legal and Marketing teams to see the possible options to upload the app to Apple Store and Google Play.
+
 
 ### Week of June 13th, 2016
 
