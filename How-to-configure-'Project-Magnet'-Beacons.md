@@ -11,7 +11,7 @@
 9. (Optional) You can change the `Name` which can make finding your beacon easier next time.
 10. Enter the default password: `666666`
 11. Press `Modify`.
-12. You beacon will turn off automatically, [turn the beacon back on](#turning-the-beacon-on)
+12. Your beacon will turn off automatically, [turn the beacon back on](#turning-the-beacon-on).
 13. Your beacon should now be broadcasting
 
 ### Turning the beacon off
