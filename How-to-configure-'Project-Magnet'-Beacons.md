@@ -7,7 +7,7 @@
 4. [Put the beacon in `eddystone-url` mode](#changing-the-beacon-mode-to-eddystone-url) (skip this step if done prior)
 2. Launch the 'Eddystone' app.
 7. Find your beacon in the list and tap it. This can be difficult if you're in a room full of beacons. Look for one marked 'URL' (in eddystone-url mode) and a large RSSI value (close to your phone).
-8. Enter a *shorted* `URL` that points to your final URL.
+8. Enter a **shorted** `URL` that points to your final URL.
 9. (Optional) You can change the `Name` which can make finding your beacon easier next time.
 10. Enter the default password: `666666`
 11. Press `Modify`.
@@ -16,11 +16,11 @@
 
 ### Turning the beacon off
 
-1. Long press the square button until the red light blinks once.
+1. Long press the square button until the **red light blinks once**.
 
 ### Turning the beacon on
 
-1. Long press the square button until the green light blinks once.
+1. Long press the square button until the **green light blinks once**.
 
 ### Changing the beacon mode to `eddystone-url`
 
