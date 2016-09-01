@@ -12,7 +12,7 @@
 10. Enter the default password: `666666`
 11. Press `Modify`.
 12. Your beacon will turn off automatically, [turn the beacon back on](#turning-the-beacon-on).
-13. Your beacon should now be broadcasting. [Turn off](#turning-off-the-beacon) the beacon when you no longer want to broadcast your URL.
+13. Your beacon should now be broadcasting. [Turn off](#turning-the-beacon-off) the beacon when you no longer want to broadcast your URL.
 
 ### Turning the beacon off
 
