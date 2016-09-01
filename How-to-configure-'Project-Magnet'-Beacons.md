@@ -35,4 +35,4 @@ The mode can be changed by double pressing the square button. The beacon's light
 1. Make sure the beacon is powered on.
 2. Double press the square button until the green light blinks **3 times**.
 
-> You should only need to do this once, unless you accidentally change the mode.
+You should only need to do this once, unless you accidentally change the mode.
