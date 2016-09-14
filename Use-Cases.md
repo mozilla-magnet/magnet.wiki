@@ -9,6 +9,8 @@
 - Bus stop live countdown
 - Tube map
 - Disruptions/delays
+- Alerting truck drivers when bicycles are near
+- Beacons in promotional vehicles to broadcast their call-to-action
 
 ### Cafe/bar
 
@@ -67,6 +69,8 @@
 - Buy tickets without standing in line
 - Ordering drinks to your seat in a stadium
 - Busker promoting their soundcloud/youtube
+- VR video experiences tied to the locations they happened
+  - Watch the winning goal of the world cup when visiting a sports stadium
 
 ### MozLondon
 
