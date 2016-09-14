@@ -33,6 +33,8 @@
 - Audio guide
 - Item description
 - Promoting current exhibition
+- Watch a video of an artist explaining their work
+- Watch a video of an art installation being built
 
 ### Conference
 
