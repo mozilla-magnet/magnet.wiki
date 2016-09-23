@@ -105,6 +105,7 @@
 - Ordering drinks to your seat in a stadium
 - Busker promoting their soundcloud/youtube
 - Videos of famous skateboarders doing a tricks at skate spots across a city
+- Youtube videos mapped to locations
 
 ### MozLondon
 
