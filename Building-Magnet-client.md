@@ -11,7 +11,7 @@ Magnet client is developed using [React Native](https://facebook.github.io/react
 
 ### Downloading & Configuring Magnet
 
-- Clone magnet-client project: `git clone git@github.com:mozilla-magnet/magnet.git && cd magnet`
+- Clone magnet-client project: `git clone git@github.com:mozilla-magnet/magnet-client.git && cd magnet`
 - Install the required dependencies: `npm install`
 - Start the development server: `npm start`
 
