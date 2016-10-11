@@ -2,6 +2,15 @@
 
 This page is a chronological history of our progress in [Magnet project](https://github.com/mozilla-magnet/magnet). We'll create more pages as we need them.
 
+### Week of October 10th, 2016
+Long time we didn't update our wiki but summer holidays and some changes in the product plan have happened during the last two months, let's try to summarize what has happened.
+* After London experiments and the [findings](https://docs.google.com/presentation/d/1-WX6ls40wQTHgToK99PJcTaNsW7ezXlpUb5EptPK6Vs/edit?usp=sharing) we got there, we decided that we need to try to upload our application to the stores to remove the installation barriers. 
+* At the end of August "Project Magnet" application was uploaded to the [Apple Store](https://itunes.apple.com/us/app/project-magnet/id1141419308) and [Google Play](https://play.google.com/store/apps/details?id=org.mozilla.magnet).
+* We also attended to the View Source conference in Berlin at mid September to run some experiments there, broadcasting schedule content so spur-of-the-moment attendees could quickly and confidently choose how to spend their time. We also give away beacons to the attendees and help them to configure them to try to measure them if that increased the number of interactions that they had during the conference and other possible uses. For more info, check [User Insights from View Source](https://docs.google.com/presentation/d/1GzQe3vLWVcILjCtAmY-e7DWYCt67uJYeGKsmDIoaBRc/edit?usp=sharing)
+* Now Project Magnet has a clearer user-value-proposition: 'Never miss the stories that matter to you'. From View Source we identified some key pain points and a second user: content providers or "publishers" that miss tools that enable them to deploy content to physical spaces. 
+* We're addressing the Physical Web content-gap problem by introducing additional content channels (GPS assisted) and an opt-in UX model will give users full control over the content they see (ad/spam/malicious content protection)
+* We will present the new pitch to the Product Innovation Board this week (Oct 12th). We'll update you about his feedback.
+
 ### Week of July 18th, 2016
 We already have the User Findings from the experiments in MozLondon: [User Study #2](https://docs.google.com/presentation/d/1-WX6ls40wQTHgToK99PJcTaNsW7ezXlpUb5EptPK6Vs/edit?usp=sharing) and [Data Analysis](https://docs.google.com/document/d/1TqqyWVW0bqCUTuoawr4Irn_fk-6bpVJJ1yJHKMDmDiY/edit?usp=sharing). The key learnings from the User Study were:
 * More barriers to people interacting with and broadcasting their own content than expected.  
