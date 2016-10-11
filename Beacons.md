@@ -16,6 +16,7 @@ https://developers.google.com/beacons/eddystone#full_support_for_eddystone
 
 Alternatively you can emulate a beacon by just downloading an application to your laptop.
 
-The application is available at: https://github.com/dermike/electron-slide-beacon/releases
+Project magnet team has created his own [**Project Magnet application for Desktop**](https://github.com/mozilla-magnet/magnet-client-desktop), so you will be able to discover physical web content around and also use your laptop to broadcast a URL as it were a beacon.
 
-You can also check the source code and build the project on your own: https://github.com/dermike/electron-slide-beacon
+There are other applications available in Internet as: https://github.com/dermike/electron-slide-beacon/releases
+where you can also check the source code and build the project on your own: https://github.com/dermike/electron-slide-beacon
