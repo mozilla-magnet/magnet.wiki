@@ -1,4 +1,7 @@
-You can download the latest version of the Magnet client (app-release.apk) for Android at our [GitHub Releases page](https://github.com/mozilla-magnet/magnet-client/releases) and contribute to our project opening github issues.
+Project Magnet application is already available in the stores, click here to download it from the [Apple Store](https://itunes.apple.com/us/app/project-magnet/id1141419308) and [Google Play](https://play.google.com/store/apps/details?id=org.mozilla.magnet)
+
+
+If you want to download the latest version of the Magnet client (app-release.apk) for Android at our [GitHub Releases page](https://github.com/mozilla-magnet/magnet-client/releases) and contribute to our project opening github issues.
 
 Although Magnet client is developed for Android and iOS, because of the restrictions to distribute iOS applications outside of Apple Marketplace you can only download executables for Android.
 
