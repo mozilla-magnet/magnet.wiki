@@ -2,7 +2,32 @@
 
 This page is a chronological history of our progress in [Magnet project](https://github.com/mozilla-magnet/magnet). We'll create more pages as we need them.
 
-### Week of October 10th, 2016
+
+## Week of October 24th, 2016
+* Last Friday we presented a [deck](https://docs.google.com/presentation/d/1Z14uaYSYxhcarFmoeOr_CBnVH34GxOKykKjuVmogrr0/edit?usp=sharing) to the PIB to nail down the target audience and stories for our Pilot/MVP.
+* Last Week we finished our first Sprint (Sprint 6) after passing Gate 0, more details of the sprint in our [wiki](https://wiki.mozilla.org/Connected_Devices/Projects/Magnet/Sprint_6). The **main Goal** for that sprint was **implementing our current service/client to work for GPS/Virtual beacons**
+
+### Sprint 6 main tasks
+* Investigate GPS solutions in React Native (iOS and Android)
+* Implement GPS content discovery on client
+* Geo Backend: Implement Magnet Service
+* Upgrade to latest react-native version as there were errors when compiling magnet for iOS10 and bugfixing
+* Metrics: Modify the metrics to identify Beacons URL and GPS or Virtual Beacons
+* Provide content for the London Pilot that fit our target audience and our technical requirements
+* Design of several options for the final UX of our client (High level)
+
+## Week of October 17th, 2016
+* We passed Gate 0 passed with caveat to nail down the use cases / segments in one week, here you have the [pitch](https://docs.google.com/a/mozilla.com/presentation/d/1oPxDE4A4qpA4UVlmn5q8pfRtyagFV-WfJ-JGPwABvNc/edit?usp=sharing) that the team presented. It includes the plan for building an MVP in order to be ready to be tested at beginning of December.
+* The Pilot or MVP will be focused on the client side to test the assumption that our app can deliver timely, relevant content, resulting in delightful experiences. The rest of elements in the architecture, as providing the beacons and the service/tools to manage them by the story tellers, will be part of the final product in case we pass Gate 1 (planned at the end of this year)
+
+### MVP main features
+* Client with minimum feature set required to validate our assumptions
+* Service to feed client with additional location based content
+* Geographic target:London
+* Magnet team publishing popular content
+* Features released and tested incrementally
+
+## Week of October 10th, 2016
 Long time we didn't update our wiki but summer holidays and some changes in the product plan have happened during the last two months, let's try to summarize what has happened.
 * After London experiments and the [findings](https://docs.google.com/presentation/d/1-WX6ls40wQTHgToK99PJcTaNsW7ezXlpUb5EptPK6Vs/edit?usp=sharing) we got there, we decided that we need to try to upload our application to the stores to remove the installation barriers. 
 * At the end of August "Project Magnet" application was uploaded to the [Apple Store](https://itunes.apple.com/us/app/project-magnet/id1141419308) and [Google Play](https://play.google.com/store/apps/details?id=org.mozilla.magnet).
@@ -11,7 +36,7 @@ Long time we didn't update our wiki but summer holidays and some changes in the 
 * We're addressing the Physical Web content-gap problem by introducing additional content channels (GPS assisted) and an opt-in UX model will give users full control over the content they see (ad/spam/malicious content protection)
 * We will present the new pitch to the Product Innovation Board this week (Oct 12th). We'll update you about his feedback.
 
-### Week of July 18th, 2016
+## Week of July 18th, 2016
 We already have the User Findings from the experiments in MozLondon: [User Study #2](https://docs.google.com/presentation/d/1-WX6ls40wQTHgToK99PJcTaNsW7ezXlpUb5EptPK6Vs/edit?usp=sharing) and [Data Analysis](https://docs.google.com/document/d/1TqqyWVW0bqCUTuoawr4Irn_fk-6bpVJJ1yJHKMDmDiY/edit?usp=sharing). The key learnings from the User Study were:
 * More barriers to people interacting with and broadcasting their own content than expected.  
 * People didn’t stay engaged with the app - they forgot about it or it was too overwhelming.
@@ -27,7 +52,7 @@ We feel that continuing to focus on conferences/events, and being able to contro
 The team has just landed basic "notifications" feature in iOS and Android to improve the engagement of the app, and in order to reduce the friction when distributing the application, we are working together with Legal and Marketing teams to see the possible options to upload the app to Apple Store and Google Play.
 
 
-### Week of June 13th, 2016
+## Week of June 13th, 2016
 
 We were running a magnet experiment around the connected devices area in MozLondon like:
 
@@ -48,7 +73,7 @@ Also we got our MVP review with the Leadership team, they were happy with our pr
 
 Check this [post in Discourse](https://discourse.mozilla-community.org/t/post-london-next-steps/9330) published by Francisco to have more info about them. More action points have been added after a team's brainstorming so feel free to discuss, add more or remove in the post. Thanks!!
 
-### Week of May 30th, 2016
+## Week of May 30th, 2016
 After interviewing 7 conference presenters and after the analysis of all the info we have the results of our [first User Study](https://docs.google.com/presentation/d/1m1rQ0KVAAQNw-O--ey1w_u22Q2QJQUWO5vsbmvrL6Ms/edit?usp=sharing).
 Our previous hypothesis "We believe that broadcasting professional content (e.g. professional websites, contact info, twitter, etc) for conference presenters will help presenters promote themselves more easily than current methods" was invalidated our previous but we got other insights from the interviews to form 4 questions:
 * How can we lessen people’s anxiety at conferences?
@@ -58,24 +83,24 @@ Our previous hypothesis "We believe that broadcasting professional content (e.g.
 
 We are creating 3 types of experiments in London All Hands for further research to have more data about those new hypotheses and get some good insights that let us choose a single direction to follow
 
-### Week of May 23th, 2016
+## Week of May 23th, 2016
 * Research: Interviews ongoing, we plan to finish them this Thursday (May 27th) so on Friday we will start with the Research Analysis
 * Development: [Sprint 3](https://wiki.mozilla.org/Connected_Devices/Projects/Magnet/Sprint_3) ongoing, QA test plan started for sched integration and the already implemented features in Magnet. we continue with the bug fixing for sched integration and adding cache to our metadata server ( We met with Activity Stream people to help us with the stabilization of the app/server)
 * We had some time for prototyping and we transformed a dumb speaker to a sonos using a raspberry pi with mopidy server streaming using spotify and everything controlled from a simple web interface that is advertised to people via physical web. [Demo video](https://www.youtube.com/watch?v=SVSvI0XUpc0)
 
-### Week of May 9th, 2016
+## Week of May 9th, 2016
 * Research: [Interview guide](https://docs.google.com/document/d/1qTx8KuwD7LVKI8hAQgaufKAu05IXgH-1ND1_n4hhTn8/edit) is ready and the team is starting with the first interviews. We plan to finish them by May 27th, after that we will analyze the results together to check if the hypothesis have been validated and determine the next steps.
 * [Sprint 2](https://wiki.mozilla.org/Connected_Devices/Projects/Magnet/Sprint_2) finished and some demos videos have been recorded to show the progress of the project. We have been able to [integrate Magnet and Sched](https://www.youtube.com/watch?v=_SJ3BUC_i1Y) app and [new visual features](https://www.youtube.com/watch?v=QqEbqCi4rqI) has been added as custom web views and feature to provide the user the option to get rid of one of the tiles or cards.
 * [Sprint 3](https://wiki.mozilla.org/Connected_Devices/Projects/Magnet/Sprint_3) started this week, goals apart of doing interviews, are the stabilization of the app to avoid server to explode if it's used by many people and prepare a regression test and execution for the Sched adaptor as some issues have already been raised and need to be fixed
 
 
-### Week of May 2nd, 2016
+## Week of May 2nd, 2016
 
 * Research: After reviewing some assumptions/hypotheses about our project, we have decided to start with the assumption that **people will be willing to broadcast their personal information, specially in events as conferences**, being the target audience Conference presenters. Research plan to refine and validate this hypotheses will be done during this week, but the rest of the Team will start having informal talks with people inside Mozilla that are used to present in conferences and other events.
 
 * Development: We already have downloadable builds. [Project Magnet](https://github.com/mozilla-magnet/magnet) in GitHub has been updated so the community can have all the info available to download Android builds and also create their own ones in Android and iOS.
 
-### Week of April 25th, 2016
+## Week of April 25th, 2016
 
 * We finished [Sprint 1](https://wiki.mozilla.org/Connected_Devices/Projects/Magnet/Sprint_1) and we already have a very basic client for Android and iOS to discover physical webs. This will be useful for prototyping and hypothesis validation. Some demo videos for [iOS](https://www.youtube.com/watch?v=gwU6sLHOBPs) and [Android](https://www.youtube.com/watch?v=l9zB4xDgjjs) were recorded during our Sprint 1 Demo and Retrospective
 * In [Sprint 2](https://wiki.mozilla.org/Connected_Devices/Projects/Magnet/Sprint_2) we have planned to work in the [assumptions/hypotheses document](https://docs.google.com/a/mozilla.com/document/d/1lutzI89LGImUKC4jGjZanH_JC4E_J9tiPzGxjOm_sIw/edit?usp=sharing) to be reviewed, as a first step to target an audience and make an attempt at making our first hypotheses to be validated. We want also to have downloadable builds and polish the clients as many tasks/issues have been detected when they were developed during last sprint.         
