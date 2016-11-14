@@ -13,6 +13,21 @@ This page is a chronological history of our progress in [Magnet project](https:/
 * To mitigate this risk we have planned to use a mock-up to run a User Study for 10 people in SF office on the week commencing Nov 28th, 2016. This study will provide us information to further validate the main assumption. In parallel we will still run a pilot in London to learn how users interact with the developed client and a FB Landing Page campaign to drive downloads of the app and validate interest
 * Here you have a complete [update](https://www.youtube.com/watch?v=W7eq7aa25bg) of all the work done during the last 3 weeks presented to the PIB together with the Project Plan and next milestones until Gate 1 (scheduled on Dec 21st)
 
+## Week of November 7th, 2016
+**Magnet team in Mozfest**
+* London team attended to the Science Fair (Friday), they presented Magnet app with the new Virtual Beacon experience. Warm welcome and really good one to one feedback.
+* Contacted to several storytellers interested in use Magnet as a channel to provide content in the future.
+
+**Mozfestation** application
+* Dietrich, Liz and Katie run an experiment based on our app during Mozfest. With very small changes in the Magnet app (as adding a counter of the beacons discovered with mozfest URL), 100 beacons were distributed in the venues encouraging people to visit all the ideas and spaces at Mozfest to discover them.
+* With the info provided from Magnet server during the experiment, Mozfest team could track people movements and create a heat map of the spaces.
+* The game was a success, and that's the reason we continue exploring the call of adventure (gamification) and completeness as possible features in the UX of Magnet to make it more engaging/compelling for future versions. Storytellers could also provide a reward encouraging people subscribed to their channels to visit more POIs
+
+**Development**: This week we will finish our second sprint, [Sprint 7](https://wiki.mozilla.org/Connected_Devices/Projects/Magnet/Sprint_7)
+* In the client side Channels subscription is almost ready in iOS and Android and the team is working on the buzz notifications
+* Server side: most of the work done, still working on an issue regarding to the 'extra_metadata' returned from the content service.
+* Research product/solution fit: Landing page test for pre-signups and app downloads from Londoners is ready. Doing a small test run on the ads over next 2 day, then will choose and do a longer run.
+
 ## Week of October 24th, 2016
 * Last Friday we presented a [deck](https://docs.google.com/presentation/d/1Z14uaYSYxhcarFmoeOr_CBnVH34GxOKykKjuVmogrr0/edit?usp=sharing) to the PIB to nail down the target audience and stories for our Pilot/MVP.
 * Last Week we finished our first Sprint (Sprint 6) after passing Gate 0, more details of the sprint in our [wiki](https://wiki.mozilla.org/Connected_Devices/Projects/Magnet/Sprint_6). The **main Goal** for that sprint was **implementing our current service/client to work for GPS/Virtual beacons**
