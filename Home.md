@@ -2,6 +2,19 @@
 
 This page is a chronological history of our progress in [Magnet project](https://github.com/mozilla-magnet/magnet). We'll create more pages as we need them.
 
+## Week of November 21th, 2016
+**Experiments/User Studies**
+* FB Landing Page campaign to drive downloads of the app and validate interest: finished a series of  [experiments](https://docs.google.com/a/mozilla.com/spreadsheets/d/19SmuAER2Jv0ro5EjiZAwUZRHgcfyYBdxkiAaWTZgOEs/edit?usp=sharing) that confirms that the problem of people wanting to rediscover their city or discover hidden secrets exists, but we did not achieve high levels of conversion (registrations or downloads) from the landing page. This could either be poor execution on the Landing Page with messages that don't connect to end users, or just lack of interest in getting an app for this problem but not qualitative data around.
+* User Validation for 10 people in SF office on the week commencing Nov 28th is ongoing. This study, based on a mock-up, will provide us information to further validate the main assumption “The Magnet experience attracts users to try the app and return frequently”. 
+
+**Development**
+* Last week will finish our third sprint [Sprint 8](https://wiki.mozilla.org/Connected_Devices/Projects/Magnet/Sprint_8) that it's the last one before uploading the client to the stores on Nov 23th (London Pilot starts on Nov 30th). Complete test Run will be executed on Nov 22th, and this week we will focus on the bugfixing
+* Last week we worked on refining the way to scan and notify users based on their location, POI Deep link from the notification, navigation in the app and call Google Analytics from native code and other tasks in order to have the client in the best shape.
+
+**Other**
+* High level planning and Roadmap post-Gate 1 (more detailed plan soon)
+* Interesting [read](https://www.linkedin.com/pulse/why-bluetooth-obstacle-beacons-anup-deshmukh) about why BT will not be an obstacle for beacons
+
 ## Week of November 14th, 2016
 **Development**
 * Finished our second sprint ([Sprint 7](https://wiki.mozilla.org/Connected_Devices/Projects/Magnet/Sprint_7)) where we have implemented Notifications and channel subscription/unsubscription in Android and iOS (Notifications demo in [Android](https://www.youtube.com/watch?v=cf4xnH0kk9c) and [iOS](https://www.youtube.com/watch?v=YE6NArlO1kM)) and the POI view ([Demo video](https://www.youtube.com/watch?v=W7eq7aa25bg))
@@ -11,7 +24,7 @@ This page is a chronological history of our progress in [Magnet project](https:/
 * Leap of Faith assumption we wanted to validate in the London pilot was “The Magnet experience attracts users to try the app and return frequently”. For that we would need an attractive UX, a stable client and quality content to engage users.
 * Concerns about whether the UX that we could implement in the development time we had, was going to be compelling/different enough to validate the Leap of Faith Assumption
 * To mitigate this risk we have planned to use a mock-up to run a User Study for 10 people in SF office on the week commencing Nov 28th, 2016. This study will provide us information to further validate the main assumption. In parallel we will still run a pilot in London to learn how users interact with the developed client and a FB Landing Page campaign to drive downloads of the app and validate interest
-* Here you have a complete [update](https://www.youtube.com/watch?v=W7eq7aa25bg) of all the work done during the last 3 weeks presented to the PIB together with the Project Plan and next milestones until Gate 1 (scheduled on Dec 21st)
+* Here you have a complete [update](https://docs.google.com/document/d/16MZ-SSLSUuyq3VdJLt9TUPc8zNEEd-7f8vATw9nJfJk/edit?usp=sharing) of all the work done during the last 3 weeks presented to the PIB together with the Project Plan and next milestones until Gate 1 (scheduled on Dec 21st)
 
 ## Week of November 7th, 2016
 **Magnet team in Mozfest**
