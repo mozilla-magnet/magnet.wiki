@@ -2,6 +2,30 @@
 
 This page is a chronological history of our progress in [Magnet project](https://github.com/mozilla-magnet/magnet). We'll create more pages as we need them.
 
+## Week of December 19th, 2016
+*  We have come back from our Hawaii ww (Dec 6th to 9th) which was very useful to the team - where we now have a stronger design direction, user journey, and stories beyond the last release. This week we will have a checkin Checkin (December 21) with PIB with the User Study results and Design Direction and we have scheduled Gate 1 review Jan 13th
+
+**User Validation Study**
+
+* Ran week before Hawaii with 9 people interviewed and testing a mockup
+* Overall had good results and validated hypothesis, but also greatly influenced our design direction and discussion during Work Week.
+* Problem Hypotheses: People have FOMO about knowledge and experiences in the world around them, existing solutions provide useful practical information but are geared towards consumption of goods and services, not gaining knowledge or experiences
+* Experience Strategy: Provide a sense of adventure and progress in the experience, combine the digital and physical worlds in a unique and compelling way, provide visually engaging stories and encourage user-generated content to add value.
+* Problem-solution fit - does our concept have value? We think it does. We are taking stories a bit deeper, and with continuity of a story across different locations. We found that our solution seems very unique and compelling to people who tried it. Can't get the type of content we have elsewhere.
+
+**Product**
+
+* New User Stories in progress based on a User Journey we worked on in Hawaii. Will release these after some team review.
+
+**Development**
+
+* Released the new iOS version right before Hawaii. Available in App Store and Google Play. Supports over 1100 deployed points of interest in London and some in San Francisco.
+* Working on technical architecture document for a more 'magazine' style interface.
+
+**UX**
+* Working on new mockups that will support the design direction.
+
+
 ## Week of November 21th, 2016
 **Experiments/User Studies**
 * FB Landing Page campaign to drive downloads of the app and validate interest: finished a series of  [experiments](https://docs.google.com/a/mozilla.com/spreadsheets/d/19SmuAER2Jv0ro5EjiZAwUZRHgcfyYBdxkiAaWTZgOEs/edit?usp=sharing) that confirms that the problem of people wanting to rediscover their city or discover hidden secrets exists, but we did not achieve high levels of conversion (registrations or downloads) from the landing page. This could either be poor execution on the Landing Page with messages that don't connect to end users, or just lack of interest in getting an app for this problem but not qualitative data around.
